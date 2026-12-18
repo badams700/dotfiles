@@ -1,6 +1,6 @@
 [output]
 use_synced_settings = true
-name = "HDMI-A-2"
+name = "DP-1"
 width = 3840
 height = 2160
 refresh_rate = 240
