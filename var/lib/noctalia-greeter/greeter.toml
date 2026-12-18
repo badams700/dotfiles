@@ -1,0 +1,29 @@
+[output]
+use_synced_settings = true
+name = "HDMI-A-2"
+width = 3840
+height = 2160
+refresh_rate = 240
+scale = 2
+
+[cursor]
+theme = "capitaine-cursors"
+size = 24
+
+[appearance]
+hide_logo = true
+scheme = "Synced"
+password_style = "default"
+theme_mode = "dark"
+font_family = "Segoe UI Variable"
+
+[appearance.wallpapers.DP-1]
+blur = 0.1
+
+[clock]
+enabled = true
+#position = "top-center"
+time_format = "{:%-I:%M %p}"
+date_format = "{:%A, %B %-d}"
+time_font_size = 64
+date_font_size = 30
