@@ -1,0 +1,19 @@
+adw-gtk-theme alsa-firmware alsa-plugins alsa-utils amd-ucode awesome-terminal-fonts baobab base-devel
+bazaar blanket blender bluez bluez-hid2hci bluez-libs bluez-obex bluez-utils cachy-update
+cachyos-gaming-applications cachyos-gaming-meta cachyos-settings cantarell-fonts cava cider
+claude-desktop cmake cpupower curtail decibels deja-dup discord dysk extra-cmake-modules fastfetch
+ffmpegthumbnailer file-roller firefox flatpak flatseal fsarchiver ghostty gimp git glances
+gnome-calculator gnome-calendar gnome-characters gnome-clocks gnome-disk-utility gnome-font-viewer
+gnome-maps gnome-text-editor go gpu-screen-recorder handbrake hwinfo impression jre-openjdk
+lib32-nvidia-utils lib32-opencl-nvidia lib32-vulkan-icd-loader libappindicator libayatana-appindicator
+libva-nvidia-driver loupe luciole mission-center networkmanager-openvpn noctalia noctalia-greeter
+noto-fonts noto-fonts-cjk noto-fonts-emoji nvidia-settings nvidia-utils nwg-look obs-studio obsidian
+onlyoffice-bin opencl-nvidia openrgb openssh pacman-contrib papers papirus-icon-theme pavucontrol
+planify plymouth power-profiles-daemon prismlauncher proton-vpn-cli protonplus qbittorrent qemu-full
+rpi-imager sbctl sbsigntools showtime snapshot speech-dispatcher stow swtpm systemd-ukify terminus-font
+thunderbird tpm2-tools ttf-bitstream-vera ttf-dejavu ttf-jetbrains-mono ttf-jetbrains-mono-nerd
+ttf-liberation ttf-meslo-nerd ttf-noto-nerd ttf-opensans ufw ufw-extras umbriel unrar unzip video-trimmer
+vim virt-manager vlc vlc-plugins-all wget xwayland-satellite yay
+
+1password lianli-linux papirus-folders qdiskinfo qt6ct-kde simple-wireplumber-gui visual-studio-code-bin zoom
+
