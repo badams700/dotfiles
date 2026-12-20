@@ -10,25 +10,20 @@ mkdir -p "$dest"
 cd "$dest" || exit 1
 
 apps=(
-  "assistant.desktop"
   "calibre-ebook-edit.desktop"
   "calibre-ebook-viewer.desktop"
   "calibre-lrfviewer.desktop"
   "cmake-gui.desktop"
-  "designer.desktop"
   "dev.noctalia.Noctalia.Annotator.desktop"
   "dev.noctalia.Noctalia.desktop"
-  "linguist.desktop"
   "lstopo.desktop"
   "nvtop.desktop"
-  "protontricks.desktop"
-  "protontricks-launch.desktop"
-  "qdbusviewer.desktop"
+  "nwg-look.desktop"
   "qt6ct.desktop"
   "qv4l2.desktop"
   "qvidcap.desktop"
-  "wine.desktop"
-  "winetricks.desktop"
+  "vkcube.desktop"
+  "vkcubepp.desktop"
 )
 
 for app in "${apps[@]}"; do
