@@ -199,9 +199,9 @@ match.app_id = "^org.gnome.FileRoller$"
 match.title = "File Roller"
 default_floating = true
 
-## [[window_rule]]
-## match.app_id = "^com\\.mitchellh\\.ghostty$"
-## default_scrolling_extent = 0.573
+[[window_rule]]
+match.app_id = "^com\\.mitchellh\\.ghostty$"
+default_scrolling_extent = 0.51
 
 [[window_rule]]
 match.app_id = "^firefox$"
