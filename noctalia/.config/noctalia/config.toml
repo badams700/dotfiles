@@ -45,6 +45,7 @@ order = [ "default" ]
     enabled = true
     end = [
         "bar",
+        "widget_2",
         "tray",
         "spacer_13",
         "notifications",
@@ -337,7 +338,7 @@ wallpaper = ""
 [lockscreen_widgets]
 enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@HDMI-A-2", "lockscreen-login-box@HDMI-A-1" ]
+widget_order = [ "lockscreen-login-box@DP-1" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -348,7 +349,7 @@ widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@HDMI-A-2", "
     box_height = 196.0
     box_width = 810.0
     cx = 960.0
-    cy = 558.0
+    cy = 554.0
     enabled = true
     output = "DP-1"
     placement_height = 1080.0
@@ -358,70 +359,10 @@ widget_order = [ "lockscreen-login-box@DP-1", "lockscreen-login-box@HDMI-A-2", "
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
         background_color = "surface_container"
-        background_opacity = 0.84
-        background_radius = 12.0
-        center_password_text = false
-        input_opacity = 0.85
-        input_radius = 6.0
-        layout = "regular"
-        show_caps_lock = true
-        show_keyboard_layout = true
-        show_login_button = true
-        show_media = true
-        show_media_controls = true
-        show_password_reveal = true
-        show_session_buttons = true
-        show_unlock_hint = false
-        show_weather = true
-
-    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
-    box_height = 196.0
-    box_width = 810.0
-    cx = 960.0
-    cy = 989.0
-    enabled = true
-    output = "HDMI-A-1"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "login_box"
-
-        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
-        background_color = "surface_container"
-        background_opacity = 0.88
-        background_radius = 12.0
-        center_password_text = false
-        input_opacity = 1.0
-        input_radius = 6.0
-        layout = "regular"
-        show_caps_lock = true
-        show_keyboard_layout = true
-        show_login_button = true
-        show_media = true
-        show_media_controls = true
-        show_password_reveal = true
-        show_session_buttons = true
-        show_unlock_hint = true
-        show_weather = true
-
-    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-2"]
-    box_height = 196.0
-    box_width = 810.0
-    cx = 960.0
-    cy = 558.0
-    enabled = true
-    output = "HDMI-A-2"
-    placement_height = 1080.0
-    placement_width = 1920.0
-    rotation = 0.0
-    type = "login_box"
-
-        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-2".settings]
-        background_color = "surface_container"
         background_opacity = 0.85
         background_radius = 12.0
         center_password_text = false
-        input_opacity = 0.9
+        input_opacity = 0.85
         input_radius = 6.0
         layout = "regular"
         show_caps_lock = true
@@ -458,7 +399,7 @@ monitors = []
 newest_on_edge = false
 offset_x = 20
 offset_y = 8
-position = "bottom_right"
+position = "top_right"
 scale = 1.0
 show_actions = true
 show_app_name = true
@@ -477,28 +418,35 @@ monitors = []
 offset_x = 20
 offset_y = 8
 orientation = "horizontal"
-position = "bottom_right"
+position = "top_right"
 position_vertical = "top_center"
 scale = 1.0
 
     [osd.kinds]
-    bluetooth = true
+    bluetooth = false
     brightness = true
     caffeine = true
     custom = true
     dnd = true
     keyboard_backlight = true
-    keyboard_layout = true
-    lock_keys = true
-    media = true
-    media_volume = true
+    keyboard_layout = false
+    lock_keys = false
+    media = false
+    media_volume = false
     nightlight = true
     power_profile = true
-    privacy = true
+    privacy = false
     volume = true
     volume_input = true
     volume_output = true
     wifi = true
+
+[plugin_settings."noctalia/screen_recorder"]
+directory = "/home/brad/Videos/Captures"
+
+[plugin_settings."rylos/usb-manager"]
+auto_mount = true
+open_after_mount = true
 
 [plugin_settings."yuuto/arch-updater"]
 aur_helper = "yay"
@@ -513,10 +461,10 @@ enabled = [
     "vn1k/icons",
     "riversyx/noctaproton-vpn",
     "noctalia/screen_recorder",
-    "0rz0rz0rz/umbriel-settings",
     "soul/umbriel-keybinds",
-    "icefish/phone-connect",
-    "rylos/usb-manager"
+    "0rz0rz0rz/umbriel-settings",
+    "rylos/usb-manager",
+    "yuuto/arch-updater"
 ]
 
     [[plugins.source]]
@@ -803,10 +751,10 @@ shell_mode = "follow"
 source = "wallpaper"
 sync_color_scheme = true
 terminal_colors = "palette"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = [ "gtk3", "gtk4", "ghostty", "kcolorscheme", "qt", "umbriel" ]
+    builtin_ids = [ "gtk3", "gtk4", "ghostty", "kcolorscheme", "luciole", "qt", "umbriel" ]
     community_ids = []
     enable_builtin_templates = true
     enable_community_templates = true
@@ -995,6 +943,11 @@ show_label = false
 type = "volume"
 
 [widget.widget]
+config_badge = false
+hide_on_empty = true
+type = "yuuto/arch-updater:widget"
+
+[widget.widget_2]
 config_badge = false
 hide_on_empty = true
 type = "yuuto/arch-updater:widget"

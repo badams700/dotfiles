@@ -1,0 +1,122 @@
+{
+  "$schema": "https://raw.githubusercontent.com/fastfetch-cli/fastfetch/2.66.0/doc/json_schema.json",
+  "logo": {
+    "type": "builtin",
+    "height": 15,
+    "width": 15,
+    "padding": {
+      "top": 2,
+      "left": 5
+    }
+  },
+  "display": {},
+  "modules": [
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[90m┌────────────────────Hardware────────────────────┐"
+    },
+    {
+      "type": "cpu",
+      "key": "  󰻠 CPU ",
+      "keyColor": "green"
+    },
+    {
+      "type": "gpu",
+      "key": "  󰍹 GPU",
+      "keyColor": "green"
+    },
+    {
+      "type": "memory",
+      "key": "  󰑭 RAM",
+      "keyColor": "green"
+    },
+    {
+      "type": "swap",
+      "key": "  \udb81\udce2 Swap",
+      "keyColor": "green"
+    },
+    {
+      "type": "disk",
+      "key": "  󰋊 Disk",
+      "keyColor": "green"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[90m└────────────────────────────────────────────────┘"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[90m┌────────────────────Software────────────────────┐"
+    },
+    {
+      "type": "os",
+      "key": "  \udb82\udcc7 OS",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "kernel",
+      "key": "  \uebc6 Kernel",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "packages",
+      "key": "  󰏗 Packages",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "shell",
+      "key": "  󰞷 Shell",
+      "keyColor": "yellow"
+    },
+    "break",
+    {
+      "type": "de",
+      "key": "  󰧨 Desktop",
+      "keyColor": "blue"
+    },
+    {
+      "type": "lm",
+      "key": "  󰍁 Login",
+      "keyColor": "blue"
+    },
+    {
+      "type": "wm",
+      "key": "  󱂬 Window Manager",
+      "keyColor": "blue"
+    },
+    {
+      "type": "wmtheme",
+      "key": "  󰉦 Theme",
+      "keyColor": "blue"
+    },
+    "break",
+    {
+      "type": "uptime",
+      "key": "  \uf017 Uptime",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "command",
+      "key": "  \udb80\udfd5 Last Update",
+      "text": "last=$(tac /var/log/pacman.log | grep -m 1 'starting full system upgrade' | awk -F'[][]' '{print $2}'); diff=$(( $(date +%s) - $(date -d \"$last\" +%s) )); d=$((diff / 86400)); h=$(((diff % 86400) / 3600)); out=''; [ $d -gt 0 ] && out=\"$d day$([ $d -ne 1 ] && echo s)\"; [ $h -gt 0 ] && out=\"${out:+$out, }$h hour$([ $h -ne 1 ] && echo s)\"; echo \"${out:-Just now}${out:+ ago}\"",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "command",
+      "key": "  \uf1fd OS Age",
+      "keyColor": "magenta",
+      "text": "birth_install=$(stat -c %W /); current=$(date +%s); time_progression=$((current - birth_install)); days_difference=$((time_progression / 86400)); echo $days_difference days"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[90m└────────────────────────────────────────────────┘"
+    },
+    {
+      "type": "colors",
+      "paddingLeft": 2,
+      "symbol": "circle"
+    }
+  ]
+}
