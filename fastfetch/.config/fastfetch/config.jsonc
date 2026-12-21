@@ -14,7 +14,7 @@
     "break",
     {
       "type": "custom",
-      "format": "\u001b[90m┌────────────────────Hardware────────────────────┐"
+      "format": "\u001b[90m┌──────────────────────Hardware──────────────────────┐"
     },
     {
       "type": "cpu",
@@ -31,24 +31,25 @@
       "key": "  󰑭 RAM",
       "keyColor": "green"
     },
-    {
-      "type": "swap",
-      "key": "  \udb81\udce2 Swap",
-      "keyColor": "green"
-    },
+//    {
+//      "type": "swap",
+//      "key": "  \udb81\udce2 Swap",
+//      "keyColor": "green"
+//    },
     {
       "type": "disk",
       "key": "  󰋊 Disk",
+      "format": "{mountpoint}: {size-used} / {size-total} ({size-percentage}) [{filesystem}]",
       "keyColor": "green"
     },
     {
       "type": "custom",
-      "format": "\u001b[90m└────────────────────────────────────────────────┘"
+      "format": "\u001b[90m└────────────────────────────────────────────────────┘"
     },
     "break",
     {
       "type": "custom",
-      "format": "\u001b[90m┌────────────────────Software────────────────────┐"
+      "format": "\u001b[90m┌──────────────────────Software──────────────────────┐"
     },
     {
       "type": "os",
@@ -74,6 +75,7 @@
     {
       "type": "de",
       "key": "  󰧨 Desktop",
+      "format": "{pretty-name} {version}",
       "keyColor": "blue"
     },
     {
@@ -111,7 +113,7 @@
     },
     {
       "type": "custom",
-      "format": "\u001b[90m└────────────────────────────────────────────────┘"
+      "format": "\u001b[90m└────────────────────────────────────────────────────┘"
     },
     {
       "type": "colors",
