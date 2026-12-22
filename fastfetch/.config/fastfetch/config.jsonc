@@ -38,8 +38,8 @@
 //    },
     {
       "type": "disk",
-      "key": "  󰋊 Disk",
-      "format": "{mountpoint}: {size-used} / {size-total} ({size-percentage}) [{filesystem}]",
+      "key": "  󰋊 Disk ({name})",
+      "format": "{size-used} / {size-total} ({size-percentage}) [{filesystem}]",
       "keyColor": "green"
     },
     {
