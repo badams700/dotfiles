@@ -1,12 +1,14 @@
 {
   "$schema": "https://raw.githubusercontent.com/fastfetch-cli/fastfetch/2.66.0/doc/json_schema.json",
   "logo": {
-    "type": "builtin",
-    "height": 15,
-    "width": 15,
+    "type": "kitty-direct",
+    "source": "/home/brad/.config/fastfetch/fastfetch.png",
+    "height": 18,
+    "width": 36,
     "padding": {
       "top": 2,
-      "left": 5
+      "left": 2,
+      "right": 2
     }
   },
   "display": {},
